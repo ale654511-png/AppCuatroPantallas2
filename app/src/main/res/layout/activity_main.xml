@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F2F2F2"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sistema de Ventas"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnProductos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Productos"
+        android:layout_marginBottom="20dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnCarrito"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ir al Carrito"
+        android:layout_marginBottom="20dp"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnResumen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Resumen"
+        android:padding="12dp"/>
+
+</LinearLayout>
